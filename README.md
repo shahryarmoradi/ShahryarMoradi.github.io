@@ -1,15 +1,12 @@
-# Shahryar Moradi Academic Website
+# Shahryar Moradi Academic Website - Dark Edition
 
-A static academic website designed for free hosting on GitHub Pages.
+A flat-file GitHub Pages website. All files must remain together at the repository root.
 
-## Publish it
+## Replace the current website
+1. In `ShahryarMoradi.github.io`, use **Add file > Upload files**.
+2. Upload all files from this package. GitHub will recognize matching filenames.
+3. Select **Commit directly to the main branch** and use the message `Redesign academic website`.
+4. If GitHub asks about replacing files, allow the replacement.
+5. Wait 1-3 minutes and hard-refresh the public website.
 
-1. Create a GitHub account with the username `ShahryarMoradi` if it is available.
-2. Create a **public** repository named exactly `ShahryarMoradi.github.io`.
-3. Upload every file and folder from this package to the repository root.
-4. Open **Settings > Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch **main** and folder **/(root)**, then click **Save**.
-7. After deployment, visit `https://ShahryarMoradi.github.io`.
-
-See `SETUP_INSTRUCTIONS.md` for detailed directions and `UPDATE_GUIDE.md` for routine edits.
+No `assets` folder is used.
