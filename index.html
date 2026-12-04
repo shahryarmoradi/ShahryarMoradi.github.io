@@ -3,307 +3,437 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shahryar Moradi, PhD | Operations Research and Healthcare Operations</title>
-<meta name="description" content="Shahryar Moradi is a Postdoctoral Research Fellow and Part-Time Professor at the Telfer School of Management, University of Ottawa, working on sequential decision-making under uncertainty, healthcare operations, supply chains, and logistics.">
+<title>Shahryar Moradi, PhD | Operations Research &amp; Management Science</title>
+<meta name="description" content="Academic website of Shahryar Moradi, PhD — operations research, management science, healthcare operations, supply chains, and logistics. Telfer School of Management, University of Ottawa.">
 <meta property="og:title" content="Shahryar Moradi, PhD">
-<meta property="og:description" content="Sequential decision-making under uncertainty for healthcare, supply chains, and urban logistics.">
+<meta property="og:description" content="Operations research and data-driven decision-making for healthcare, logistics, and resilient systems.">
 <meta property="og:image" content="shahryar-moradi.jpg">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#16211c">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/newsreader/opsz.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/newsreader/opsz-italic.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/public-sans/index.css">
+<meta name="theme-color" content="#0b1118">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <div class="wrap bar">
-    <a class="wordmark" href="#top">Shahryar Moradi</a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav id="site-nav" aria-label="Main">
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="Shahryar Moradi, home">
+      <span class="monogram">SM</span>
+      <span class="brand-text">Shahryar Moradi<small>PhD · University of Ottawa</small></span>
+    </a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav-links">
+      <span class="menu-bars" aria-hidden="true"></span><span class="menu-label">Menu</span>
+    </button>
+    <nav id="nav-links" aria-label="Main">
       <a href="#research">Research</a>
       <a href="#publications">Publications</a>
       <a href="#teaching">Teaching</a>
       <a href="#talks">Talks</a>
-      <a href="#about">About</a>
-      <a class="nav-cv" href="Shahryar_Moradi_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+      <a href="#honours">Honours</a>
+      <a href="#news">News</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cv" href="Shahryar_Moradi_CV.pdf" target="_blank" rel="noopener">CV ↗</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
 
-<!-- ============ HERO ============ -->
-<section id="top" class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-text">
-      <h1>Shahryar Moradi</h1>
-      <p class="role">Postdoctoral Research Fellow and Part-Time Professor<br>Telfer School of Management, University of Ottawa</p>
-      <p class="lede">I build methods for making good decisions over time when demand, disruptions, and resources are uncertain, and I apply them to hospitals, supply chains, and city logistics.</p>
-      <ul class="profile-links">
-        <li><a href="mailto:smoradi@uottawa.ca">smoradi@uottawa.ca</a></li>
-        <li><a href="https://scholar.google.com/citations?user=ees_5RIAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
-        <li><a href="https://orcid.org/0000-0002-5579-5934" target="_blank" rel="noopener">ORCID</a></li>
-        <li><a href="https://www.linkedin.com/in/shahryarmoradi/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://www.researchgate.net/profile/Shahryar-Moradi" target="_blank" rel="noopener">ResearchGate</a></li>
-      </ul>
+<!-- ================= HERO ================= -->
+<section id="home" class="hero">
+  <div class="hero-bg" aria-hidden="true"><div class="grid-lines"></div><div class="glow one"></div><div class="glow two"></div></div>
+  <div class="container hero-grid">
+    <div class="portrait-column">
+      <div class="portrait-frame"><img src="shahryar-moradi.jpg" alt="Portrait of Shahryar Moradi" width="495" height="487"></div>
+      <div class="availability"><span class="dot"></span> Ottawa, Canada</div>
     </div>
-    <figure class="portrait">
-      <img src="shahryar-moradi.jpg" alt="Shahryar Moradi" width="495" height="487">
-    </figure>
-  </div>
-
-  <figure class="wrap vfa" aria-labelledby="vfa-cap">
-    <div class="vfa-plot">
-      <svg id="vfa-svg" viewBox="0 0 1000 300" preserveAspectRatio="none" role="img" aria-label="A smooth value-function curve, approximated by straight-line segments whose breakpoints are added where the approximation error is largest."></svg>
-    </div>
-    <figcaption id="vfa-cap">
-      <p><span class="fig-no">Figure 1.</span> An error-driven, piecewise-affine approximation of a value function. Each step adds a breakpoint where the gap to the true curve is largest. This is the idea behind my current work on approximate dynamic programming.</p>
-      <div class="vfa-controls">
-        <span class="legend-true">True value</span>
-        <span class="legend-approx">Approximation</span>
-        <span class="vfa-readout" aria-live="polite"><span id="vfa-k">2</span> breakpoints, largest error <span id="vfa-err">–</span></span>
-        <button type="button" id="vfa-step">Add a breakpoint</button>
-        <button type="button" id="vfa-reset" class="quiet">Start over</button>
+    <div class="hero-copy">
+      <p class="eyebrow">Operations Research · Management Science · Applied AI</p>
+      <h1>Shahryar<br><em>Moradi</em></h1>
+      <p class="position">Postdoctoral Research Fellow &amp; Part-Time Professor</p>
+      <p class="institution">Business Analytics &amp; Information Systems · Telfer School of Management, University of Ottawa</p>
+      <p class="statement">I design optimization and learning-enabled decision methods for complex service and logistics systems, with a focus on healthcare operations, resilient supply chains, and dynamic resource allocation.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#research">Explore research</a>
+        <a class="button ghost" href="Shahryar_Moradi_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+        <a class="button ghost" href="mailto:smoradi@uottawa.ca">Get in touch</a>
       </div>
-    </figcaption>
-  </figure>
-</section>
+      <div class="social">
+        <a href="https://scholar.google.com/citations?user=ees_5RIAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener">Google Scholar ↗</a>
+        <a href="https://orcid.org/0000-0002-5579-5934" target="_blank" rel="noopener">ORCID ↗</a>
+        <a href="https://www.linkedin.com/in/shahryarmoradi/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://www.researchgate.net/profile/Shahryar-Moradi" target="_blank" rel="noopener">ResearchGate ↗</a>
+      </div>
+    </div>
+  </div>
 
-<!-- ============ RECENT ============ -->
-<section class="recent" aria-labelledby="recent-h">
-  <div class="wrap">
-    <h2 id="recent-h" class="small-head">Recent</h2>
-    <ol class="recent-list">
-      <li><time datetime="2026-09">Fall 2026</time><p>Teaching <a href="#teaching">MHA 5300, Data-Driven Decision-Making in Health Systems</a>.</p></li>
-      <li><time datetime="2026">2026</time><p>Finalist for the CORS Transportation and Logistics SIG Gilbert Laporte Student Paper Award.</p></li>
-      <li><time datetime="2026">2026</time><p><a href="#p-pom">Patient-scheduling paper</a> published in <i>Production and Operations Management</i>.</p></li>
-      <li><time datetime="2026-03">Mar 2026</time><p>Completed my PhD and started as a Postdoctoral Research Fellow at Telfer.</p></li>
-    </ol>
+  <div class="container">
+    <ul class="stats" aria-label="At a glance">
+      <li><strong data-count="9">9</strong><span>Research papers<br>published, in review &amp; in progress</span></li>
+      <li><strong data-count="13">13</strong><span>Conference &amp;<br>invited presentations</span></li>
+      <li><strong data-count="7">7</strong><span>Awards, prizes &amp;<br>scholarships</span></li>
+      <li><strong data-count="5">5</strong><span>Journals served<br>as ad-hoc reviewer</span></li>
+    </ul>
   </div>
 </section>
 
-<!-- ============ RESEARCH ============ -->
+<!-- ================= PROFILE ================= -->
+<section class="intro">
+  <div class="container intro-grid">
+    <p class="label">Academic profile</p>
+    <div>
+      <h2>Decision science for systems that cannot afford poor decisions.</h2>
+      <p class="intro-text">My research develops sequential decision-making, approximate dynamic programming, stochastic optimization, decomposition, simulation, and learning-integrated optimization methods. I apply these methods to appointment systems, parcel-locker networks, resilient supply chains, evacuation planning, warehouse operations, and other resource-constrained service systems.</p>
+      <div class="education">
+        <article>
+          <span class="edu-years">2021 – 2026</span>
+          <h3>PhD in Management (Healthcare Systems)</h3>
+          <p>University of Ottawa</p>
+          <p class="edu-note">Thesis: <i>Dynamic and Stochastic Decision-Making: Applications in Healthcare Operations</i></p>
+        </article>
+        <article>
+          <span class="edu-years">2018 – 2020</span>
+          <h3>MSc in Industrial Engineering</h3>
+          <p>Sharif University of Technology</p>
+          <p class="edu-note">Thesis: <i>Integrated Operations Management for Outpatient Departments</i></p>
+        </article>
+        <article>
+          <span class="edu-years">2014 – 2018</span>
+          <h3>BSc in Industrial Engineering</h3>
+          <p>University of Tehran</p>
+          <p class="edu-note">Thesis: <i>Modeling Resilient Supply Chains for Risk Management</i></p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESEARCH ================= -->
 <section id="research" class="section">
-  <div class="wrap split">
-    <div class="split-head">
-      <h2>Research</h2>
-      <p class="intro">My work sits between method and application. I develop approximate dynamic programming, stochastic optimization, decomposition, and simulation methods, then test them on operational problems where decisions compound over time.</p>
+  <div class="container">
+    <div class="section-head reveal">
+      <div><p class="kicker">Research</p><h2>Research agenda</h2></div>
+      <p>Methodologically rigorous work grounded in consequential operational problems.</p>
     </div>
-    <div class="split-body">
-      <article class="area">
+    <div class="research-grid">
+      <article class="research-card featured reveal">
+        <div class="card-top"><span>01</span><small>Core methodology</small></div>
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M6 40 L16 24 L26 30 L42 8" /><circle cx="16" cy="24" r="3"/><circle cx="26" cy="30" r="3"/><circle cx="42" cy="8" r="3"/></svg></div>
         <h3>Sequential decision-making under uncertainty</h3>
-        <p>Markov decision processes and approximate dynamic programming for problems too large to solve exactly: fitted value iteration, adaptive piecewise value-function approximation, and cheaper policy evaluation through multi-fidelity simulation.</p>
-        <p class="related">Related: <a href="#p-regional">Adaptive regional piecewise VFA</a>, <a href="#p-breakpoint">Surrogate-guided breakpoint search</a></p>
+        <p>Approximate dynamic programming, Markov decision processes, fitted value iteration, adaptive value-function approximation, and multi-fidelity policy evaluation.</p>
+        <div class="tags"><span>ADP</span><span>MDP</span><span>Simulation</span><span>Machine learning</span></div>
       </article>
-      <article class="area">
+      <article class="research-card reveal">
+        <div class="card-top"><span>02</span><small>Application domain</small></div>
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="8" y="10" width="32" height="30" rx="3"/><path d="M8 18 H40 M16 6 V14 M32 6 V14 M24 24 V34 M19 29 H29"/></svg></div>
         <h3>Healthcare operations</h3>
-        <p>Advance and same-day appointment scheduling for patients with different priorities and service needs, radiotherapy centre performance, and evacuation planning for people who need assistance during natural disasters.</p>
-        <p class="related">Related: <a href="#p-pom">Multi-priority patient scheduling</a>, <a href="#p-radio">Radiotherapy centres</a>, <a href="#p-evac">Supported evacuation</a>, <a href="#p-combined">Combined advance and appointment scheduling</a></p>
+        <p>Advance and intraday appointment scheduling, patient access, multi-priority service systems, radiotherapy operations, and supported evacuation.</p>
+        <div class="tags"><span>Scheduling</span><span>Patient flow</span></div>
       </article>
-      <article class="area">
+      <article class="research-card reveal">
+        <div class="card-top"><span>03</span><small>Application domain</small></div>
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="10" cy="24" r="4"/><circle cx="38" cy="10" r="4"/><circle cx="38" cy="38" r="4"/><circle cx="24" cy="24" r="4"/><path d="M14 24 H20 M27 21 L35 13 M27 27 L35 35 M38 14 V34"/></svg></div>
         <h3>Resilient supply chains</h3>
-        <p>Network design that holds up under several kinds of disruption at once, using multi-objective stochastic optimization and Benders-type decomposition to keep large instances tractable.</p>
-        <p class="related">Related: <a href="#p-resilient">Resilient supply chain network design</a></p>
+        <p>Network design under heterogeneous disruptions, multi-objective stochastic optimization, resilience measurement, and decomposition.</p>
+        <div class="tags"><span>Benders</span><span>Resilience</span></div>
       </article>
-      <article class="area">
-        <h3>Urban logistics and warehousing</h3>
-        <p>Real-time control of parcel-locker networks, including which orders to admit, where to place them, and when to relocate them, as well as storage-assignment and picking policies for warehouses.</p>
-        <p class="related">Related: <a href="#p-locker">Parcel-locker networks</a>, <a href="#p-warehouse">Storage assignment and order picking</a></p>
+      <article class="research-card reveal">
+        <div class="card-top"><span>04</span><small>Application domain</small></div>
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="32" rx="2"/><path d="M8 19 H40 M8 30 H40 M19 8 V40 M30 8 V40"/><circle cx="24.5" cy="24.5" r="2"/></svg></div>
+        <h3>Urban logistics &amp; warehousing</h3>
+        <p>Dynamic parcel-locker admission and placement, relocation policies, storage decisions, order picking, perishability, and resource scarcity.</p>
+        <div class="tags"><span>Logistics</span><span>Dynamic control</span></div>
+      </article>
+    </div>
+
+    <div class="projects-title reveal"><h3>Current projects</h3><span>Selected work in progress</span></div>
+    <div class="project-list">
+      <article class="reveal"><span class="status">Working paper</span><h4>Combined Advance and Appointment Scheduling for Multi-Priority Patients</h4><p>Integrating advance booking and intraday scheduling for multi-priority, multi-service-class healthcare services.</p></article>
+      <article class="reveal"><span class="status review">Under review</span><h4>Resilient Supply-Chain Network Design</h4><p>Multi-objective stochastic design under heterogeneous disruption mechanisms using a hybrid NNC–Benders approach.</p></article>
+      <article class="reveal"><span class="status">Working paper</span><h4>Dynamic Parcel-Locker Network Management</h4><p>Joint order admission, locker assignment, and intra-locker relocation under uncertain pickup and delivery flows.</p></article>
+      <article class="reveal"><span class="status">Working paper</span><h4>Adaptive Piecewise-Affine Approximate Dynamic Programming</h4><p>Regional value-function approximation, surrogate-guided breakpoint search, and multi-fidelity policy evaluation for high-dimensional sequential decisions.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PUBLICATIONS ================= -->
+<section id="publications" class="section dark-panel">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><p class="kicker">Scholarship</p><h2>Publications</h2></div>
+      <a class="text-link" href="https://scholar.google.com/citations?user=ees_5RIAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener">Complete record on Google Scholar ↗</a>
+    </div>
+
+    <div class="pub-filters" role="group" aria-label="Filter publications">
+      <button type="button" class="active" data-filter="all" aria-pressed="true">All <span>9</span></button>
+      <button type="button" data-filter="journal" aria-pressed="false">Journal articles <span>2</span></button>
+      <button type="button" data-filter="review" aria-pressed="false">Under review <span>2</span></button>
+      <button type="button" data-filter="working" aria-pressed="false">Working papers <span>5</span></button>
+    </div>
+
+    <div class="publication-list">
+      <article data-type="journal">
+        <div class="pub-meta"><span>Journal article</span><time>2026</time></div>
+        <div>
+          <h3>Advance Multi-Priority, Multi-Appointment Patient Scheduling with Dependent Demand and Lead Times</h3>
+          <p><strong>S. Moradi</strong>, A. Sauré, and J. Patrick · <i>Production and Operations Management</i>, 35(3), 855–875.</p>
+          <a class="pub-link" href="https://doi.org/10.1177/10591478251356474" target="_blank" rel="noopener">DOI ↗</a>
+        </div>
+      </article>
+      <article data-type="journal">
+        <div class="pub-meta"><span>Journal article</span><time>2022</time></div>
+        <div>
+          <h3>The Utilization of Patients’ Information to Improve the Performance of Radiotherapy Centers: A Data-Driven Approach</h3>
+          <p><strong>S. Moradi</strong>, M. Najafi, S. Mesgari, and H. Zolfagharinia · <i>Computers &amp; Industrial Engineering</i>, 172, 108547.</p>
+          <a class="pub-link" href="https://doi.org/10.1016/j.cie.2022.108547" target="_blank" rel="noopener">DOI ↗</a>
+        </div>
+      </article>
+      <article data-type="review">
+        <div class="pub-meta"><span>Under review</span><time>EJOR · 4th round</time></div>
+        <div>
+          <h3>A Relaxation-Based Decomposition Approach for Solving a Supported-Evacuation Problem in Natural Disasters</h3>
+          <p><strong>S. Moradi</strong>, A. Sauré, and J. Patrick · <i>European Journal of Operational Research</i> (under review).</p>
+          <a class="pub-link" href="https://doi.org/10.48550/arXiv.2608.05413" target="_blank" rel="noopener">arXiv preprint ↗</a>
+        </div>
+      </article>
+      <article data-type="review">
+        <div class="pub-meta"><span>Under review</span><time>IJPR · 2nd round</time></div>
+        <div>
+          <h3>Resilient Supply Chain Network Design under Heterogeneous Disruptions: A Multi-Objective Stochastic Optimization and Decomposition Approach</h3>
+          <p><strong>S. Moradi</strong>, S.M. Hosseini, and S. Hajmohammad · <i>International Journal of Production Research</i> (under review).</p>
+        </div>
+      </article>
+      <article data-type="working">
+        <div class="pub-meta"><span>Working paper</span><time>Preprint</time></div>
+        <div>
+          <h3>Adaptive Regional Piecewise Value Function Approximation: A Weighted, Error-Driven Fitted Value Iteration Approach</h3>
+          <p><strong>S. Moradi</strong>, J. Patrick, and A. Sauré.</p>
+          <a class="pub-link" href="https://dx.doi.org/10.2139/ssrn.6798198" target="_blank" rel="noopener">SSRN ↗</a>
+        </div>
+      </article>
+      <article data-type="working">
+        <div class="pub-meta"><span>Working paper</span><time>Draft on request</time></div>
+        <div>
+          <h3>Surrogate-Guided Adaptive Breakpoint Search with Multi-Fidelity Policy Evaluation for Piecewise-Affine Approximate Dynamic Programming</h3>
+          <p><strong>S. Moradi</strong>, J. Patrick, and A. Sauré.</p>
+        </div>
+      </article>
+      <article data-type="working">
+        <div class="pub-meta"><span>Working paper</span><time>Draft on request</time></div>
+        <div>
+          <h3>Dynamic Order Admission, Locker Assignment, and Intra-Locker Relocation for a Network of Parcel Lockers</h3>
+          <p><strong>S. Moradi</strong>, A. Sauré, and J. Patrick.</p>
+        </div>
+      </article>
+      <article data-type="working">
+        <div class="pub-meta"><span>Working paper</span><time>Draft on request</time></div>
+        <div>
+          <h3>Combined Advance and Appointment Scheduling for Multi-Priority and Multi-Service Class Patients</h3>
+          <p><strong>S. Moradi</strong>, A. Kandakoglu, A. Sauré, and M. Begen.</p>
+        </div>
+      </article>
+      <article data-type="working">
+        <div class="pub-meta"><span>Working paper</span><time>In progress</time></div>
+        <div>
+          <h3>A Cost-Efficient Storage Location Assignment and Order Picking Policy for Improved Warehouse Management</h3>
+          <p>A. Moosavi, <strong>S. Moradi</strong>, A. Sauré, and B. Erfani.</p>
+        </div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ============ PUBLICATIONS ============ -->
-<section id="publications" class="section band">
-  <div class="wrap split">
-    <div class="split-head">
-      <h2>Publications</h2>
-      <p class="intro">Drafts marked “on request” are available by email.</p>
-      <p><a class="plain-link" href="https://scholar.google.com/citations?user=ees_5RIAAAAJ&amp;hl=en" target="_blank" rel="noopener">Full record on Google Scholar</a></p>
-    </div>
-    <div class="split-body">
-      <h3 class="group">Journal articles</h3>
-      <ol class="pubs">
-        <li id="p-pom">
-          <p class="pub-title">Advance multi-priority, multi-appointment patient scheduling with dependent demand and lead times</p>
-          <p class="pub-authors"><b>S. Moradi</b>, A. Sauré, J. Patrick</p>
-          <p class="pub-venue"><i>Production and Operations Management</i>, 35(3), 855–875, 2026</p>
-          <p class="pub-links"><a href="https://doi.org/10.1177/10591478251356474" target="_blank" rel="noopener">DOI</a></p>
-        </li>
-        <li id="p-radio">
-          <p class="pub-title">The utilization of patients’ information to improve the performance of radiotherapy centers: A data-driven approach</p>
-          <p class="pub-authors"><b>S. Moradi</b>, M. Najafi, S. Mesgari, H. Zolfagharinia</p>
-          <p class="pub-venue"><i>Computers &amp; Industrial Engineering</i>, 172, 108547, 2022</p>
-          <p class="pub-links"><a href="https://doi.org/10.1016/j.cie.2022.108547" target="_blank" rel="noopener">DOI</a></p>
-        </li>
-      </ol>
-
-      <h3 class="group">Under review</h3>
-      <ol class="pubs">
-        <li id="p-evac">
-          <p class="pub-title">A relaxation-based decomposition approach for solving a supported-evacuation problem in natural disasters</p>
-          <p class="pub-authors"><b>S. Moradi</b>, A. Sauré, J. Patrick</p>
-          <p class="pub-venue"><i>European Journal of Operational Research</i>, fourth round</p>
-          <p class="pub-links"><a href="https://doi.org/10.48550/arXiv.2608.05413" target="_blank" rel="noopener">arXiv preprint</a></p>
-        </li>
-        <li id="p-resilient">
-          <p class="pub-title">Resilient supply chain network design under heterogeneous disruptions: A multi-objective stochastic optimization and decomposition approach</p>
-          <p class="pub-authors"><b>S. Moradi</b>, S.M. Hosseini, S. Hajmohammad</p>
-          <p class="pub-venue"><i>International Journal of Production Research</i>, second round</p>
-        </li>
-      </ol>
-
-      <h3 class="group">Working papers</h3>
-      <ol class="pubs">
-        <li id="p-regional">
-          <p class="pub-title">Adaptive regional piecewise value function approximation: A weighted, error-driven fitted value iteration approach</p>
-          <p class="pub-authors"><b>S. Moradi</b>, J. Patrick, A. Sauré</p>
-          <p class="pub-links"><a href="https://dx.doi.org/10.2139/ssrn.6798198" target="_blank" rel="noopener">SSRN preprint</a></p>
-        </li>
-        <li id="p-breakpoint">
-          <p class="pub-title">Surrogate-guided adaptive breakpoint search with multi-fidelity policy evaluation for piecewise-affine approximate dynamic programming</p>
-          <p class="pub-authors"><b>S. Moradi</b>, J. Patrick, A. Sauré</p>
-          <p class="pub-links"><span>Draft on request</span></p>
-        </li>
-        <li id="p-locker">
-          <p class="pub-title">Dynamic order admission, locker assignment, and intra-locker relocation for a network of parcel lockers</p>
-          <p class="pub-authors"><b>S. Moradi</b>, A. Sauré, J. Patrick</p>
-          <p class="pub-links"><span>Draft on request</span></p>
-        </li>
-        <li id="p-combined">
-          <p class="pub-title">Combined advance and appointment scheduling for multi-priority and multi-service class patients</p>
-          <p class="pub-authors"><b>S. Moradi</b>, A. Kandakoglu, A. Sauré, M. Begen</p>
-          <p class="pub-links"><span>Draft on request</span></p>
-        </li>
-        <li id="p-warehouse">
-          <p class="pub-title">A cost-efficient storage location assignment and order picking policy for improved warehouse management</p>
-          <p class="pub-authors">A. Moosavi, <b>S. Moradi</b>, A. Sauré, B. Erfani</p>
-        </li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<!-- ============ TEACHING ============ -->
+<!-- ================= TEACHING ================= -->
 <section id="teaching" class="section">
-  <div class="wrap split">
-    <div class="split-head">
-      <h2>Teaching</h2>
-      <p class="intro">I teach statistics, analytics, and decision modelling to business and health-systems students at the University of Ottawa, where I have taught since 2024.</p>
+  <div class="container">
+    <div class="section-head reveal">
+      <div><p class="kicker">Teaching</p><h2>Teaching &amp; supervision</h2></div>
+      <p>Quantitative courses taught through applied, decision-focused examples at the Telfer School of Management since 2024.</p>
     </div>
-    <div class="split-body">
-      <h3 class="group">As instructor</h3>
-      <dl class="courses">
-        <div><dt>MHA 5300</dt><dd><span class="course-name">Data-Driven Decision-Making in Health Systems</span><span class="terms">Fall 2026</span></dd></div>
-        <div><dt>MGT 5302</dt><dd><span class="course-name">Decision Analytics</span><span class="terms">Winter 2026</span></dd></div>
-        <div><dt>ADM 2304</dt><dd><span class="course-name">Application of Statistical Methods in Business</span><span class="terms">Winter 2024, Winter 2025, Fall 2025, Summer 2026</span></dd></div>
-      </dl>
-      <h3 class="group">As teaching assistant</h3>
-      <p class="ta">University of Ottawa, 2021–2025: Business Analytics; Operations Management; Business Optimization Analytics; Business Forecasting Analytics; Statistical Methods in Business; Statistics for Management.</p>
-      <p class="ta">Sharif University of Technology, 2018–2020: Introduction to Operations Research; Health Information Systems.</p>
+    <div class="teaching-grid">
+      <article class="reveal">
+        <p class="course-code">MHA 5300</p>
+        <h3>Data-Driven Decision-Making in Health Systems</h3>
+        <p>Statistics and analytics for evidence-based managerial decisions in healthcare.</p>
+        <p class="terms">Fall 2026 · Graduate</p>
+      </article>
+      <article class="reveal">
+        <p class="course-code">MGT 5302</p>
+        <h3>Decision Analytics</h3>
+        <p>Quantitative modelling and analytical tools for managerial decision-making.</p>
+        <p class="terms">Winter 2026 · Graduate</p>
+      </article>
+      <article class="reveal">
+        <p class="course-code">ADM 2304</p>
+        <h3>Application of Statistical Methods in Business</h3>
+        <p>Applied statistical reasoning, inference, and regression in business contexts.</p>
+        <p class="terms">W2024 · W2025 · F2025 · S2026</p>
+      </article>
+    </div>
+
+    <div class="ta-block reveal">
+      <div>
+        <h3>Teaching assistant</h3>
+        <p class="ta-where">University of Ottawa, 2021 – 2025</p>
+        <ul class="chip-list">
+          <li>Business Analytics</li><li>Operations Management</li><li>Business Optimization Analytics</li><li>Business Forecasting Analytics</li><li>Statistical Methods in Business</li><li>Statistics for Management</li>
+        </ul>
+      </div>
+      <div>
+        <h3>&nbsp;</h3>
+        <p class="ta-where">Sharif University of Technology, 2018 – 2020</p>
+        <ul class="chip-list">
+          <li>Introduction to Operations Research</li><li>Health Information Systems</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="teaching-interests reveal"><strong>Teaching interests</strong><span>Operations research</span><span>Business analytics</span><span>Healthcare analytics</span><span>Simulation</span><span>Supply-chain management</span></div>
+  </div>
+</section>
+
+<!-- ================= TALKS ================= -->
+<section id="talks" class="section muted-panel">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><p class="kicker">Talks</p><h2>Presentations</h2></div>
+      <p>Conference and invited presentations. <span class="star">*</span> Presented by a co-author.</p>
+    </div>
+    <div class="talk-layout">
+      <div class="timeline">
+        <article class="reveal"><time>2026</time><div>
+          <h3>INFORMS Healthcare <span class="star">*</span></h3><p>Raleigh, NC, USA</p>
+          <h3>CORS Annual Meeting</h3><p>Kingston, ON, Canada</p>
+          <h3>Western Decision Sciences Institute (WDSI)</h3><p>Vancouver, BC, Canada</p>
+        </div></article>
+        <article class="reveal"><time>2025</time><div>
+          <h3>CORS Annual Meeting</h3><p>Edmonton, AB, Canada</p>
+          <h3>European Conference on Operational Research (EURO) <span class="star">*</span></h3><p>University of Leeds, UK</p>
+          <h3>Optimization Days (JOPT)</h3><p>Montréal, QC, Canada</p>
+        </div></article>
+        <article class="reveal"><time>2024</time><div>
+          <h3>INFORMS Annual Meeting <span class="star">*</span></h3><p>Seattle, WA, USA</p>
+          <h3>CORS Annual Meeting</h3><p>London, ON, Canada</p>
+          <h3>Administrative Sciences Association of Canada (ASAC)</h3><p>Montréal, QC, Canada</p>
+        </div></article>
+        <article class="reveal"><time>2023</time><div>
+          <h3>INFORMS Healthcare</h3><p>Toronto, ON, Canada</p>
+          <h3>IFORS Triennial Conference <span class="star">*</span></h3><p>Santiago, Chile</p>
+          <h3>CORS Annual Meeting</h3><p>Montréal, QC, Canada</p>
+        </div></article>
+      </div>
+      <aside class="media-card reveal">
+        <div class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v10M8 7a4 4 0 0 0 8 0V5a4 4 0 0 0-8 0zM5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
+        <p class="kicker">Invited talk · 2026</p>
+        <h3>CORS Ottawa Chapter</h3>
+        <p>Invited research presentation on sequential decision-making and approximate dynamic programming for healthcare and logistics systems.</p>
+        <div class="media-foot">
+          <p>Interested in a seminar or guest lecture?</p>
+          <a class="button primary small" href="mailto:smoradi@uottawa.ca?subject=Seminar%20invitation">Invite me to speak</a>
+        </div>
+      </aside>
     </div>
   </div>
 </section>
 
-<!-- ============ TALKS ============ -->
-<section id="talks" class="section band">
-  <div class="wrap split">
-    <div class="split-head">
-      <h2>Talks</h2>
-      <p class="intro">Conference and invited presentations. An asterisk marks talks given by a co-author.</p>
+<!-- ================= HONOURS ================= -->
+<section id="honours" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><p class="kicker">Recognition</p><h2>Awards &amp; honours</h2></div>
+      <p>Research awards, competitive prizes, and scholarships.</p>
     </div>
-    <div class="split-body talks">
-      <div class="year"><h3>2026</h3><ul>
-        <li><b>Invited talk</b>, CORS Ottawa Chapter</li>
-        <li>INFORMS Healthcare, Raleigh, NC<span class="co" title="Presented by a co-author">*</span></li>
-        <li>CORS Annual Meeting, Kingston, ON</li>
-        <li>Western Decision Sciences Institute, Vancouver, BC</li>
-      </ul></div>
-      <div class="year"><h3>2025</h3><ul>
-        <li>CORS Annual Meeting, Edmonton, AB</li>
-        <li>EURO Conference, Leeds, UK<span class="co" title="Presented by a co-author">*</span></li>
-        <li>Optimization Days, Montréal, QC</li>
-      </ul></div>
-      <div class="year"><h3>2024</h3><ul>
-        <li>INFORMS Annual Meeting, Seattle, WA<span class="co" title="Presented by a co-author">*</span></li>
-        <li>CORS Annual Meeting, London, ON</li>
-        <li>ASAC Conference, Montréal, QC</li>
-      </ul></div>
-      <div class="year"><h3>2023</h3><ul>
-        <li>INFORMS Healthcare, Toronto, ON</li>
-        <li>IFORS Triennial Conference, Santiago, Chile<span class="co" title="Presented by a co-author">*</span></li>
-        <li>CORS Annual Meeting, Montréal, QC</li>
-      </ul></div>
+    <div class="award-grid">
+      <article class="award highlight reveal"><time>2025</time><h3>Best Student Paper Award</h3><p>CORS Health Care Operational Research (HCOR) Special Interest Group</p></article>
+      <article class="award highlight reveal"><time>2024</time><h3>1st Prize, Graduate Research Thesis Competition</h3><p>4th Annual Telfer Graduate Research Program competition</p></article>
+      <article class="award wide reveal"><time>2026</time><h3>Finalist, Gilbert Laporte Student Paper Award</h3><p>CORS Transportation and Logistics SIG</p></article>
+      <article class="award reveal"><time>2025</time><h3>Finalist, Graduate Research Thesis Competition</h3><p>5th Annual Telfer Graduate Research Program competition</p></article>
+      <article class="award reveal"><time>2025</time><h3>BMO Scholarship</h3><p>Bank of Montreal, University of Ottawa</p></article>
+      <article class="award reveal"><time>2024</time><h3>Honourable Mention, Student Paper Competition</h3><p>ASAC Conference</p></article>
+      <article class="award wide reveal"><time>2021 – 2025</time><h3>Telfer Graduate Scholarship</h3><p>Telfer School of Management, University of Ottawa</p></article>
+      <article class="award reveal"><time>Earlier</time><h3>National Entrance Exam Distinctions</h3><p>Ranked 3rd nationally in Iran’s MSc entrance exam (10,000+ candidates)</p></article>
     </div>
-  </div>
-</section>
 
-<!-- ============ ABOUT ============ -->
-<section id="about" class="section">
-  <div class="wrap split">
-    <div class="split-head">
-      <h2>About</h2>
-      <p class="intro">I completed my PhD in Management (Healthcare Systems) at the University of Ottawa in 2026, supervised by Antoine Sauré and Jonathan Patrick. Before that, I trained as an industrial engineer in Tehran.</p>
-    </div>
-    <div class="split-body about-cols">
-      <div>
-        <h3 class="group">Education</h3>
-        <ul class="plain">
-          <li><b>PhD, Management (Healthcare Systems)</b><br>University of Ottawa, 2021–2026<br><i>Dynamic and stochastic decision-making: Applications in healthcare operations</i></li>
-          <li><b>MSc, Industrial Engineering</b><br>Sharif University of Technology, 2018–2020</li>
-          <li><b>BSc, Industrial Engineering</b><br>University of Tehran, 2014–2018</li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="group">Awards</h3>
-        <ul class="plain">
-          <li>Finalist, CORS Gilbert Laporte Student Paper Award, 2026</li>
-          <li>Best Student Paper Award, CORS Health Care OR SIG, 2025</li>
-          <li>BMO Scholarship, University of Ottawa, 2025</li>
-          <li>First Prize, Telfer Graduate Research Thesis Competition, 2024</li>
-          <li>Finalist, Telfer Graduate Research Thesis Competition, 2025</li>
-          <li>Honourable Mention, ASAC Student Paper Competition, 2024</li>
-          <li>Telfer Graduate Scholarship, 2021–2025</li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="group">Service</h3>
-        <ul class="plain">
-          <li>Reviewer for <i>International Journal of Production Research</i>, <i>Transportation Research Part E</i>, <i>Annals of Operations Research</i>, <i>Computers &amp; Industrial Engineering</i>, and <i>Service Science</i></li>
-          <li>Reviewer, ASAC Management Science student paper competition, 2024</li>
-          <li>Organizing team, AIME 2026 Conference</li>
-          <li>Vice-President Finance, Telfer Research Student Association, 2024–2025</li>
-        </ul>
+    <div class="service reveal">
+      <div class="service-head"><p class="kicker">Service</p><h3>Academic service &amp; leadership</h3></div>
+      <div class="service-cols">
+        <div>
+          <h4>Ad-hoc reviewer</h4>
+          <ul>
+            <li><i>International Journal of Production Research</i></li>
+            <li><i>Transportation Research Part E</i></li>
+            <li><i>Annals of Operations Research</i></li>
+            <li><i>Computers &amp; Industrial Engineering</i></li>
+            <li><i>Service Science</i></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Leadership &amp; community</h4>
+          <ul>
+            <li>Organizing team, AIME 2026 Conference, University of Ottawa</li>
+            <li>Vice-President Finance, Telfer Research Student Association (2024 – 2025)</li>
+            <li>Reviewer, ASAC Management Science Student Paper Competition (2024)</li>
+            <li>Judge, Business Analytics Capstone Presentations, Telfer (2025)</li>
+            <li>PhD in Health Systems orientation sessions (2024, 2025)</li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ CONTACT ============ -->
+<!-- ================= NEWS ================= -->
+<section id="news" class="section muted-panel">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><p class="kicker">Updates</p><h2>News</h2></div>
+      <p>Research, talks, publications, and academic activities.</p>
+    </div>
+    <div class="news-list">
+      <article class="reveal"><div class="news-meta"><time>Fall 2026</time><span>Teaching</span></div><h3>Teaching MHA 5300 at Telfer</h3><p>Leading the graduate course Data-Driven Decision-Making in Health Systems.</p></article>
+      <article class="reveal"><div class="news-meta"><time>2026</time><span>Award</span></div><h3>Gilbert Laporte Student Paper Award finalist</h3><p>Recognized by the CORS Transportation and Logistics Special Interest Group.</p></article>
+      <article class="reveal"><div class="news-meta"><time>2026</time><span>Publication</span></div><h3>Paper published in <i>Production and Operations Management</i></h3><p>Advance multi-priority, multi-appointment patient scheduling with dependent demand and lead times.</p></article>
+      <article class="reveal"><div class="news-meta"><time>Mar 2026</time><span>Appointment</span></div><h3>PhD completed; postdoctoral fellowship at Telfer</h3><p>Joined the Business Analytics and Information Systems Section as a Postdoctoral Research Fellow.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
 <section id="contact" class="contact">
-  <div class="wrap contact-grid">
-    <h2>I’m glad to hear about collaborations, seminar invitations, and student questions.</h2>
-    <div class="contact-details">
-      <a class="email" href="mailto:smoradi@uottawa.ca">smoradi@uottawa.ca</a>
-      <address>Telfer School of Management<br>University of Ottawa<br>55 Laurier Avenue East<br>Ottawa, ON K1N 6N5</address>
-      <a class="cv-button" href="Shahryar_Moradi_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+  <div class="container contact-grid">
+    <div>
+      <p class="kicker">Contact</p>
+      <h2>Research collaboration, seminars, and academic inquiries.</h2>
+      <p class="contact-lead">I welcome conversations about research collaborations, speaking invitations, and opportunities in operations research and analytics.</p>
+    </div>
+    <div class="contact-card">
+      <a class="email" href="mailto:smoradi@uottawa.ca">smoradi@uottawa.ca ↗</a>
+      <address>Telfer School of Management<br>University of Ottawa<br>55 Laurier Avenue East<br>Ottawa, Ontario K1N 6N5, Canada</address>
+      <a class="button dark" href="Shahryar_Moradi_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+      <div class="social">
+        <a href="https://scholar.google.com/citations?user=ees_5RIAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener">Scholar</a>
+        <a href="https://orcid.org/0000-0002-5579-5934" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://www.linkedin.com/in/shahryarmoradi/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.researchgate.net/profile/Shahryar-Moradi" target="_blank" rel="noopener">ResearchGate</a>
+      </div>
     </div>
   </div>
 </section>
 
 </main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <span>© <span id="year">2026</span> Shahryar Moradi</span>
-    <a href="#top">Back to top</a>
+<footer>
+  <div class="container">
+    <span>© <b id="year">2026</b> Shahryar Moradi</span>
+    <span>Operations Research · Management Science</span>
+    <a href="#home">Back to top ↑</a>
   </div>
 </footer>
+
+<a class="to-top" href="#home" aria-label="Back to top">↑</a>
 
 <script src="script.js"></script>
 </body>

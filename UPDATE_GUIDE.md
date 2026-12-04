@@ -1,38 +1,33 @@
-# Update guide
+# Maintenance Guide
 
-Edit `index.html` directly on GitHub (open the file, click the pencil icon, then commit).
+Edit `index.html` on GitHub (open the file > pencil icon > commit).
 
-## Add a "Recent" item
-Find `<ol class="recent-list">`. Paste a new item at the top and delete the oldest so four remain:
+## Add news
+Search for `<div class="news-list">` and paste a new article right below it (remove the oldest so four remain):
 
 ```html
-<li><time datetime="2027-01">Jan 2027</time><p>One short sentence about the news.</p></li>
+<article class="reveal"><div class="news-meta"><time>Month 2027</time><span>Publication</span></div><h3>Title of the announcement</h3><p>One concise sentence with the important context.</p></article>
 ```
 
 ## Add a publication
-Find the right group under `id="publications"` (Journal articles, Under review, or Working papers) and paste:
+Search for `<div class="publication-list">` and paste a new article. Set `data-type` to `journal`, `review`, or `working` so the filter buttons work, and update the counts on the filter buttons.
 
 ```html
-<li id="p-shortname">
-  <p class="pub-title">Title in sentence case</p>
-  <p class="pub-authors"><b>S. Moradi</b>, A. Coauthor, B. Coauthor</p>
-  <p class="pub-venue"><i>Journal Name</i>, volume(issue), pages, year</p>
-  <p class="pub-links"><a href="https://doi.org/..." target="_blank" rel="noopener">DOI</a></p>
-</li>
+<article data-type="journal">
+  <div class="pub-meta"><span>Journal article</span><time>2027</time></div>
+  <div>
+    <h3>Paper Title</h3>
+    <p><strong>S. Moradi</strong>, A. Coauthor, and B. Coauthor · <i>Journal Name</i>, vol(issue), pages.</p>
+    <a class="pub-link" href="https://doi.org/..." target="_blank" rel="noopener">DOI ↗</a>
+  </div>
+</article>
 ```
-
-When a paper moves from "Under review" to "Journal articles", cut the whole `<li>` block and paste it into the new group. Keep its `id` so the links in the Research section still work.
-
-To link a paper from a research area, add `<a href="#p-shortname">Short name</a>` to that area's "Related:" line.
 
 ## Add a talk
-Find the year under `id="talks"` and add a line:
+Search for `<div class="timeline">`. Add a `<h3>Conference</h3><p>City, Country</p>` pair inside the right year, or copy a whole `<article class="reveal"><time>2027</time>...</article>` block for a new year. Add `<span class="star">*</span>` for talks presented by a co-author.
 
-```html
-<li>Conference name, City, Province or Country</li>
-```
-
-For a new year, copy a whole `<div class="year">…</div>` block. Add `<span class="co" title="Presented by a co-author">*</span>` after talks given by a co-author.
+## Update the headline numbers
+Search for `<ul class="stats"` and edit the numbers.
 
 ## Update the CV
-Upload a new file with exactly the same name, `Shahryar_Moradi_CV.pdf`, to replace the old one.
+Upload a new PDF with exactly the same name: `Shahryar_Moradi_CV.pdf`.
